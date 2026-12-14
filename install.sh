@@ -74,8 +74,7 @@ for id in "$ID" "$USAGE_ID"; do
   mkdir -p "$pkg/contents/code" "$pkg/contents/ui"
   cp "$DIR"/plasma/shared/code/*.js "$pkg/contents/code/"
   cp "$DIR"/plasma/shared/ui/*.qml "$pkg/contents/ui/"
-  # Pieces of one widget that the other uses too (both also serve the
-  # Windows version from where they are, so they stay there).
+  # Pieces of one widget that the other uses too.
   cp "$DIR/plasma/$ID/contents/code/hats.js" "$pkg/contents/code/"
   cp "$DIR/plasma/$USAGE_ID/contents/ui/MiniClaudito.qml" "$pkg/contents/ui/"
   python3 "$DIR/plasma/make_strings.py" "$DIR/i18n" "$pkg/contents/code/strings.js"

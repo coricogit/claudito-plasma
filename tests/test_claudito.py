@@ -29,7 +29,7 @@ BASH = {"tool_name": "Bash", "tool_input": {"command": "make", "description": "B
 GREP = {"tool_name": "Grep", "tool_input": {"pattern": "x"}}
 
 # These run the Linux scripts as they are (fcntl, /proc, /usr/share/zoneinfo).
-# On Windows the same scripts are tested through windows/tests.
+# The Windows version (github.com/coricogit/claudito) has its own copies and tests.
 linux_only = unittest.skipUnless(sys.platform.startswith("linux"), "needs Linux")
 
 
